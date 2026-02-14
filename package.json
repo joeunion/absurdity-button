@@ -1,5 +1,5 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "claude_code_101",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
